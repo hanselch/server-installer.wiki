@@ -1,4 +1,8 @@
-Welcome friend to the Server Installer wiki! This is where many of the 'how-to' and technical jargen stuff will come about from the program.
+# Home Page
+
+## Welcome friend to the Server Installer wiki! 
+
+This is where many of the 'how-to' and technical jargon stuff will come about from the program.
 
 > [!note]
 > This is a most def a WIP page, over time when the program becomes more and more intuitive, I will be adding more technical and easy to follow instruction on certain options.
