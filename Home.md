@@ -1,5 +1,3 @@
-# Home Page
-
 ## Welcome friend to the Server Installer wiki! 
 
 This is where many of the 'how-to' and technical jargon stuff will come about from the program.
