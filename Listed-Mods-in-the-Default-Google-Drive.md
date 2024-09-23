@@ -49,6 +49,7 @@ Below are the listed mods by category and alphabetized.
 - Another Furniture Mods
 - Bits and Chisels
 - Clutter
+- Comforts
 - Decorative Blocks
 - Handcrafted
 - Lanterns Belong on Walls
@@ -91,7 +92,12 @@ Below are the listed mods by category and alphabetized.
 - Convenient Name Tags
 - Crafting Tweaks
 - Custom Crosshair
+- Easy Anvils
+- Easy Magic
+- Easy Shulker Boxes
 - Elytra Slot
+- Horse Buff
+- Inventory Sort
 - Item Highlighter
 - Jade
 - Jade Addons
@@ -103,10 +109,19 @@ Below are the listed mods by category and alphabetized.
 - More Banner Features
 - Mouse Tweaks
 - Sodium Dynamic Lights
+- Soul Fire'd
 - Stendhal
 - Tree Harvester
 - Universal Graves
+- Universal Bonemeal
 - What Are They Up To (WATUT)
+
+## Appearance and Sound
+- Ambientsounds
+- Immersive Thunders
+- Nyf's Spiders
+- Particular
+- Sounds
 
 ## Optimization
 - BadOptimizations
@@ -143,7 +158,9 @@ Below are the listed mods by category and alphabetized.
 - Architecture API
 - Balm
 - Cloth Config API
+- Cobweb
 - CoroUtil
+- CreativeCore
 - Dawn API
 - Fabric API
 - Fabric Language Kotlin
@@ -156,11 +173,14 @@ Below are the listed mods by category and alphabetized.
 - Kiwi
 - Lithostitched
 - Moonlight Lib
+- MRU
 - oωo (owo-lib)
 - playerAnimator
+- PuzzlesLib
 - Resourceful Config
 - Resourceful Lib
 - Statement Lib
+- Sushi Bar
 - YetAnotherConfigLib
 
 ## Server and Social
