@@ -6,8 +6,6 @@ If you are looking for a way to change the setting to linking your zip file from
 
 # Mods
 
-# LEFT OFF ON NOT ENOUGH ANIMATIONS
-
 Below are the listed mods by category and alphabetized.
 
 ## Building and Decorations
@@ -15,12 +13,15 @@ Below are the listed mods by category and alphabetized.
 - Beautify: Refabricated
 - Furnish
 - Handcrafted
+- Joy of Painting
 - Lantern's Belong on Walls
 - Night Lights
 - Playdate
+- Runelic
 - Shutters
 - Twigs
 - VerdantVibes
+- Wraith's Waystones
 
 ### Macaw's Building
 - Macaw's Bridges
@@ -32,6 +33,9 @@ Below are the listed mods by category and alphabetized.
 ### Create
 - Create Fabric
 - Create Interactive
+    - Valkyrien Skies
+- Create Slice and Dice
+- Create Steam 'n' Rails
 
 ## Consumables
 
@@ -44,32 +48,53 @@ Below are the listed mods by category and alphabetized.
 - Nether's Delight Refabricated
 
 ## Animals and Mob Improvements
-- Hybrid Aquatic
+- Beneath the Wetlands
 - Creeper Overhaul
 - Enderman Overhaul
 - Friends and Foes
     - Moobloom
+- Hybrid Aquatic
 - Minecraft Comes Alive (MCA) Reborn
 - More Mob Variants
+- Nyf's Spiders
+- Ribbits
+- Tide
+- Wildlife
 
 ## Tools, Items and Additional Uses
 - Additional Additions
 - Exposure
 - Immersive Melodies
 - Nature's Compass
+- Traveler's Backpack
+- Gliders (by Jeryn) 
 
 ## Quality of Life
 - Antique Atlas
+    - Surveystones
+- Apple Skins
 - Armor Stand
+- Better Clouds
 - BetterF3
+- Better Third Person 
 - Easy Anvils
 - Easy Magic
 - Graves
 - Highlight
+- Immersive Winds
 - Item Highlighter
 - Let Sleeping Dogs Lay
 - Mod Menu
 - Mouse Tweaks
+- Not Enough Crashes
+- OrthoCamera
+- Particle Rain
+- Presence Footsteps
+- Scholar
+- Smooth Scrolling
+- Sounds
+- What the Hell is That? (WTHIT)
+- Zoomify
 
 ### Just Enough Items (JEI)
 - Just Enough Items (JEI)
@@ -79,7 +104,7 @@ Below are the listed mods by category and alphabetized.
 
 ## Misc
 - Easy NPC
-- Better Clouds
+- Trinkets
 
 ### Let's Do
 - Let's Do API
@@ -98,6 +123,8 @@ Below are the listed mods by category and alphabetized.
 - Cosmetica
 - Eating Animation
 - Not Enough Animations
+- Skinlayer 3D
+- What Are They up to? (WATUT)
 
 ## Optimization
 - Concurrent Chunk Management Engine (C2ME)
@@ -111,6 +138,15 @@ Below are the listed mods by category and alphabetized.
 - MemoryLeak Fix
 - Model Fix
 - Not Enough Recipe Book (NERB)
+- Server Ping Fixer
+- Starlight
+
+### Sodium
+- Sodium
+- Reese's Sodium Options
+- Sodium Dynamic Lighting
+- Sodium Extra
+- Sodium Option's API
 
 > [!note]
 > If you want to add shaders in your modpack, these are the two mods you need:
@@ -123,6 +159,8 @@ Below are the listed mods by category and alphabetized.
 
 ## World Generation
 - Bushier Flowers
+- Promenade
+- Terralith
 
 ### Fabric Seasons
 - Fabric Seasons
@@ -148,4 +186,13 @@ Below are the listed mods by category and alphabetized.
 - Kambrik
 - Moonlight
 - MRU
-
+- OctoLib
+- owo Lib
+- Patchouil
+- Puzzles Lib
+- Resourceful Config 
+- ResourcefulLib
+- Statement
+- Surveyor
+- YetAnotherConfigLib
+- Yung's API
