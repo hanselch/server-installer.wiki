@@ -11,6 +11,7 @@ Below are the listed mods by category and alphabetized.
 ## Building and Decorations
 - Amendments
 - Beautify: Refabricated
+- Bits and Chiesals
 - Furnish
 - Handcrafted
 - Joy of Painting
@@ -82,6 +83,7 @@ Below are the listed mods by category and alphabetized.
 - Graves
 - Highlight
 - Immersive Winds
+- Immersive Thunder
 - Item Highlighter
 - Let Sleeping Dogs Lay
 - Mod Menu
@@ -158,9 +160,21 @@ Below are the listed mods by category and alphabetized.
 > - Distant Horizon
 
 ## World Generation
+- Better End
+- Better Nether
 - Bushier Flowers
 - Promenade
 - Terralith
+
+### Yung's
+- Yung's API
+- Yung's Better Desert Temple
+- Yung's Better Dungeon's
+- Yung's Better Jungle Temple
+- Yung's Better Mineshafts
+- Yung's Better Ocean Monuments
+- Yung's Better Strongholds
+- Yung's Better Witch Huts
 
 ### Fabric Seasons
 - Fabric Seasons
@@ -195,4 +209,3 @@ Below are the listed mods by category and alphabetized.
 - Statement
 - Surveyor
 - YetAnotherConfigLib
-- Yung's API
