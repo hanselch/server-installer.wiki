@@ -11,7 +11,6 @@ Below are the listed mods by category and alphabetized.
 ## Building and Decorations
 - Amendments
 - Beautify: Refabricated
-- Bits and Chiesals (NEW)
 - Furnish
 - Handcrafted
 - Infinity Buttons (NEW)
