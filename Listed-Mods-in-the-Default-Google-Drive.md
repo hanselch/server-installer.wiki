@@ -11,9 +11,10 @@ Below are the listed mods by category and alphabetized.
 ## Building and Decorations
 - Amendments
 - Beautify: Refabricated
-- Bits and Chiesals
+- Bits and Chiesals (NEW)
 - Furnish
 - Handcrafted
+- Infinity Buttons (NEW)
 - Joy of Painting
 - Lantern's Belong on Walls
 - Night Lights
@@ -83,7 +84,7 @@ Below are the listed mods by category and alphabetized.
 - Graves
 - Highlight
 - Immersive Winds
-- Immersive Thunder
+- Immersive Thunder (NEW)
 - Item Highlighter
 - Let Sleeping Dogs Lay
 - Mod Menu
@@ -96,6 +97,7 @@ Below are the listed mods by category and alphabetized.
 - Smooth Scrolling
 - Sounds
 - What the Hell is That? (WTHIT)
+- Where is it? (NEW)
 - Zoomify
 
 ### Just Enough Items (JEI)
@@ -166,15 +168,15 @@ Below are the listed mods by category and alphabetized.
 - Promenade
 - Terralith
 
-### Yung's
+### Yung's (NEW)
 - Yung's API
-- Yung's Better Desert Temple
-- Yung's Better Dungeon's
-- Yung's Better Jungle Temple
-- Yung's Better Mineshafts
-- Yung's Better Ocean Monuments
-- Yung's Better Strongholds
-- Yung's Better Witch Huts
+- Yung's Better Desert Temple (NEW)
+- Yung's Better Dungeon's (NEW)
+- Yung's Better Jungle Temple (NEW)
+- Yung's Better Mineshafts (NEW)
+- Yung's Better Ocean Monuments (NEW)
+- Yung's Better Strongholds (NEW)
+- Yung's Better Witch Huts (NEW)
 
 ### Fabric Seasons
 - Fabric Seasons
